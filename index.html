@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mask Engine · 面具引擎 — Personality Mirrors Across Contexts</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="Mask Engine analyzes the personalities you wear across work, romance, internet, family, public and private contexts — surfacing hidden desires, defensive patterns, and emotional suppression.">
+<meta name="keywords" content="personality, persona, mask, identity, psychology, social mask, AI psychological analysis, hidden self, emotional suppression, defensive behavior, 面具, 人格, 心理学">
+<meta name="author" content="Gewenbo">
+<link rel="canonical" href="https://mask-engine.psyverse.fun/">
+<link rel="alternate" hreflang="en" href="https://mask-engine.psyverse.fun/">
+<link rel="alternate" hreflang="zh-CN" href="https://mask-engine.psyverse.fun/">
+<link rel="alternate" hreflang="x-default" href="https://mask-engine.psyverse.fun/">
+<meta property="og:title" content="Mask Engine — Personality Mirrors Across Contexts">
+<meta property="og:description" content="Six masks. One self. Mask Engine surfaces the personalities you wear across context — and the costs of switching between them.">
+<meta property="og:url" content="https://mask-engine.psyverse.fun/">
+<meta property="og:site_name" content="Psyverse">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mask Engine">
+<meta name="twitter:description" content="Personality mirrors across context — work, romance, internet, family, public, private.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#9d6fff">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Mask Engine",
+  "description": "AI-native analysis of personality masks across social contexts — surfacing hidden desires, defensive patterns, and emotional suppression.",
+  "url": "https://mask-engine.psyverse.fun/",
+  "inLanguage": ["en", "zh-CN"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+
+<!-- favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><radialGradient id='g' cx='30%25' cy='25%25'><stop offset='0%25' stop-color='%23c9a6ff'/><stop offset='100%25' stop-color='%234a2db8'/></radialGradient></defs><rect width='32' height='32' rx='7' fill='url(%23g)'/><path d='M9 11 Q9 8 12 8 L20 8 Q23 8 23 11 L23 18 Q23 24 16 26 Q9 24 9 18 Z' fill='none' stroke='white' stroke-width='1.6'/><circle cx='13' cy='15' r='1.3' fill='white'/><circle cx='19' cy='15' r='1.3' fill='white'/></svg>">
+
+<!-- fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Analytics -->
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+</head>
+<body>
+
+<!-- ==================== NAV ==================== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 11 Q8 7 13 7 L19 7 Q24 7 24 11 L24 18 Q24 25 16 27 Q8 25 8 18 Z" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"/>
+          <ellipse cx="13" cy="15" rx="1.4" ry="1.6" fill="white"/>
+          <ellipse cx="19" cy="15" rx="1.4" ry="1.6" fill="white"/>
+        </svg>
+      </span>
+      <span class="brand-name">
+        <span lang="en">Mask Engine</span>
+        <span lang="zh">面具引擎</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#masks"><span lang="en">Masks</span><span lang="zh">面具</span></a>
+      <a href="#heatmap"><span lang="en">Heatmap</span><span lang="zh">热力</span></a>
+      <a href="#switch"><span lang="en">Switching</span><span lang="zh">切换</span></a>
+      <a href="#desires"><span lang="en">Desires</span><span lang="zh">欲望</span></a>
+      <a href="#defense"><span lang="en">Defense</span><span lang="zh">防御</span></a>
+      <a href="#suppress"><span lang="en">Suppression</span><span lang="zh">压抑</span></a>
+      <a href="#mirror"><span lang="en">Mirror</span><span lang="zh">镜面</span></a>
+    </div>
+    <div class="nav-ctrl">
+      <button class="btn" id="lang-btn" aria-label="Toggle language">EN</button>
+      <button class="btn" id="theme-btn" aria-label="Toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span lang="en">Mirror · Six Masks · One Self</span>
+        <span lang="zh">镜面 · 六重面具 · 一个自我</span>
+      </div>
+      <h1 class="display">
+        <span lang="en">The personalities you wear, <em>before you remember wearing them.</em></span>
+        <span lang="zh">那些你<em>已忘记自己正在佩戴</em>的人格。</span>
+      </h1>
+      <p class="lede">
+        <span lang="en">Mask Engine analyzes the six personas you cycle through every day — work, romance, internet, family, public, private — and surfaces the hidden desires, defensive patterns, and emotional suppression that hold them in place.</span>
+        <span lang="zh">面具引擎分析你每天循环穿戴的六重人格——职场、亲密、互联网、家庭、公开、私密——并揭示那些将它们维系在原位的隐藏欲望、防御模式与情绪压抑。</span>
+      </p>
+      <div class="tags">
+        <span class="tag">work persona</span>
+        <span class="tag">romantic persona</span>
+        <span class="tag">internet persona</span>
+        <span class="tag">defensive layer</span>
+        <span class="tag">hidden self</span>
+        <span class="tag">EN · 中文</span>
+      </div>
+    </div>
+    <div class="mask-orbit" id="mask-orbit"></div>
+  </div>
+</header>
+
+<!-- ==================== L1 · SIX MASKS ==================== -->
+<section id="masks">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M1 · The Six Masks</div>
+      <h2><span lang="en">Six contexts. Six personalities. One self underneath.</span><span lang="zh">六种语境，六重人格，下面是同一个自我。</span></h2>
+      <p class="sec-lede"><span lang="en">A "personality" isn't a single object. It's a context-conditioned policy network — a different one fires depending on who's watching, what's at stake, and what the room rewards. Below: the six most studied contexts.</span><span lang="zh">"人格"不是一个单一物体，而是一组随语境切换的策略网络——不同的网络在不同的观察者、利害与房间奖励下被激活。以下是研究最多的六种语境。</span></p>
+    </div>
+    <div class="grid c3" id="masks-grid"></div>
+  </div>
+</section>
+
+<!-- ==================== L2 · HEATMAP ==================== -->
+<section id="heatmap">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M2 · Personality Heatmap</div>
+      <h2><span lang="en">Twelve traits × six contexts. The trait that's stable across the row is the closest thing to "you."</span><span lang="zh">十二种特质 × 六种语境。整行都稳定的那一项，是最接近"你"的东西。</span></h2>
+      <p class="sec-lede"><span lang="en">Each cell is the AI estimate of how strongly a trait expresses in a given context (0 = absent, 9 = dominant). Look for stripes (context-stable = identity-core), gradients (context-shifted = adaptive), and inversions (context-reversed = suppression sites).</span><span lang="zh">每个单元格是该特质在给定语境下表达强度的 AI 估计（0=缺席，9=主导）。横向条纹（语境稳定）= 身份核心；横向渐变（语境位移）= 适应；横向反转（语境逆转）= 压抑点。</span></p>
+    </div>
+    <div class="heatmap" id="heatmap-table"></div>
+  </div>
+</section>
+
+<!-- ==================== L3 · SWITCHING ==================== -->
+<section id="switch">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M3 · Mask Switching Graph</div>
+      <h2><span lang="en">Every transition has a cost. The expensive ones are where you fracture.</span><span lang="zh">每次切换都有代价。代价高的那条边，是你裂开的地方。</span></h2>
+      <p class="sec-lede"><span lang="en">A radial graph of context-to-context transitions. Edge thickness = transition frequency. Edge color = cognitive cost (red = high, gold = medium, green = low). The triangle work ↔ romantic ↔ family is where most adults pay the highest tax.</span><span lang="zh">语境间切换的径向图。边的粗细 = 切换频率。边的颜色 = 认知代价（红=高，金=中，绿=低）。职场 ↔ 亲密 ↔ 家庭三角是大多数成年人交税最重的地方。</span></p>
+    </div>
+    <div class="switch-wrap">
+      <div id="switch-svg"></div>
+      <div class="context-list" id="context-list"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== L4 · DESIRES ==================== -->
+<section id="desires">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M4 · Hidden Desire Detection</div>
+      <h2><span lang="en">Eight desire archetypes. The mask is what shows; the desire is what makes the mask necessary.</span><span lang="zh">八种欲望原型。面具是显露之物，欲望是让面具变得必要之物。</span></h2>
+      <p class="sec-lede"><span lang="en">Surface behavior is what others see. Latent indicator is what the AI watches for. Don't read this as a typology — read it as a checklist of vectors that pull on every mask you wear.</span><span lang="zh">表层行为是他人所见，潜在指标是 AI 所追踪。不要把它读作类型学，而要读作牵引你每一重面具的向量清单。</span></p>
+    </div>
+    <div class="grid c4" id="desires-grid"></div>
+  </div>
+</section>
+
+<!-- ==================== L5 · DEFENSE ==================== -->
+<section id="defense">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M5 · Defensive Behavior Patterns</div>
+      <h2><span lang="en">Seven defenses. Each one buys you something — and charges you something.</span><span lang="zh">七种防御。每一种都为你买来某物——也向你收取某物。</span></h2>
+      <p class="sec-lede"><span lang="en">Defenses aren't pathologies. They're load-bearing. The question isn't whether you use them — you do — but which ones, when they trigger, and whether the price stays affordable.</span><span lang="zh">防御不是病理，它们是承重的。问题不在于你是否使用它们——你确实在用——而在于使用哪一种、何时触发，以及代价是否仍然可负担。</span></p>
+    </div>
+    <div class="grid c3" id="defense-grid"></div>
+  </div>
+</section>
+
+<!-- ==================== L6 · SUPPRESSION LAB ==================== -->
+<section id="suppress">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M6 · Emotional Suppression Index</div>
+      <h2><span lang="en">Suppression is cheap per-event. It's the integral that breaks you.</span><span lang="zh">压抑在单次事件上是便宜的。让你崩溃的是它的积分。</span></h2>
+      <p class="sec-lede"><span lang="en">Move the sliders. Watch the accumulation curve and the predicted breach window. The model is intentionally simple — three coefficients in a saturating exponential — because the point isn't precision; it's the shape of the cost.</span><span lang="zh">移动滑块。观察累积曲线与预测的破裂窗口。模型刻意保持简单——三个系数构成的饱和指数——因为重点不是精确度，而是代价的形状。</span></p>
+    </div>
+    <div class="suppress-lab">
+      <div class="slider-row">
+        <label><span><span lang="en">Daily suppression load</span><span lang="zh">每日压抑负荷</span></span> <span class="mono" id="v-load">5</span></label>
+        <input type="range" min="0" max="10" value="5" id="s-load">
+      </div>
+      <div class="slider-row">
+        <label><span><span lang="en">Recovery time per day (hours)</span><span lang="zh">每日恢复时间（小时）</span></span> <span class="mono" id="v-rec">2</span></label>
+        <input type="range" min="0" max="8" value="2" id="s-rec">
+      </div>
+      <div class="slider-row">
+        <label><span><span lang="en">Trusted social outlet (0–10)</span><span lang="zh">可信赖的社交出口（0–10）</span></span> <span class="mono" id="v-out">3</span></label>
+        <input type="range" min="0" max="10" value="3" id="s-out">
+      </div>
+      <div class="out" id="suppress-out"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== L7 · MIRROR (AI) ==================== -->
+<section id="mirror">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M7 · The Mirror Engine</div>
+      <h2><span lang="en">Five canned probes plus a free-text fallback. Five well-formed answers beat infinite plausible-sounding text.</span><span lang="zh">五个预设探针 + 自由文本回退。五个成型的回答胜过无穷个貌似合理的回答。</span></h2>
+      <p class="sec-lede"><span lang="en">Each probe analyses a multi-mask interaction. The free-text box runs a heuristic over your input — not a frontier model. Honesty: this is a tool for surfacing patterns, not a clinical instrument and not a substitute for a therapist who actually knows you.</span><span lang="zh">每个探针都分析一种多面具互动。自由文本框对输入运行启发式——不是前沿模型。坦诚：这是一个用于浮现模式的工具，不是临床仪器，也不能替代真正了解你的治疗师。</span></p>
+    </div>
+    <div class="mirror-wrap">
+      <div class="prompt-grid" id="prompt-grid"></div>
+      <div class="mirror-input">
+        <textarea id="mirror-input" placeholder="e.g. 'I'm warm with friends but cold and clipped with my family. It's been like this for years.'"></textarea>
+        <button id="mirror-go"><span lang="en">Reflect</span><span lang="zh">映照</span></button>
+      </div>
+      <div class="mirror-out" id="mirror-out"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== L8 · GUARDRAILS ==================== -->
+<section id="rails">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">M8 · Guardrails</div>
+      <h2><span lang="en">What this engine refuses to pretend.</span><span lang="zh">本引擎拒绝伪装的事。</span></h2>
+    </div>
+    <div class="rails">
+      <h3><span lang="en">Five things Mask Engine will not do.</span><span lang="zh">面具引擎不会做的五件事。</span></h3>
+      <ul>
+        <li><span lang="en"><strong>No "true self" essentialism.</strong> The masks are the personality. There is no static core hiding underneath waiting to be unmasked — only patterns of stability across context.</span><span lang="zh"><strong>不做"真实自我"本质论。</strong>面具就是人格本身。下面没有一个静止的、等待被揭开的核心——只有跨语境的稳定模式。</span></li>
+        <li><span lang="en"><strong>No personality-test determinism.</strong> No 4-letter codes, no enneagram numbers, no fixed buckets that follow you forever. Traits are dispositions, not destinies.</span><span lang="zh"><strong>不做人格测试决定论。</strong>没有四字母代码，没有九型人格编号，没有跟你一辈子的固定桶。特质是倾向，不是宿命。</span></li>
+        <li><span lang="en"><strong>No "unmask others" framing.</strong> This engine analyses the masks <em>you</em> describe — your own. It refuses prompts of the form "tell me what hidden agenda this person has." Use it as a mirror, not a scope.</span><span lang="zh"><strong>不做"揭穿他人"框架。</strong>本引擎只分析<em>你</em>描述的面具——你自己的。它拒绝"告诉我这个人有什么隐藏目的"形式的提问。把它当镜子用，不是望远镜。</span></li>
+        <li><span lang="en"><strong>No manipulation playbook.</strong> The defensive-pattern catalog is descriptive, not prescriptive. We will not generate "how to use this to control someone" outputs.</span><span lang="zh"><strong>不做操纵手册。</strong>防御模式目录是描述性的，不是处方性的。我们不会生成"如何用此控制某人"的输出。</span></li>
+        <li><span lang="en"><strong>No infinite-AI-generation slop.</strong> Five well-formed canned probes plus one heuristic fallback is better discipline than infinite plausible-sounding LLM text. If you want depth, see a real therapist.</span><span lang="zh"><strong>不做无限 AI 生成的污水。</strong>五个成型的预设探针加一个启发式回退，比无穷个貌似合理的 LLM 文本是更好的纪律。要深度，请去找真正的治疗师。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <span lang="en">Mask Engine · part of the </span>
+    <span lang="zh">面具引擎 · </span>
+    <a href="https://psyverse.fun">Psyverse</a>
+    <span lang="zh"> 投资组合的一部分</span>
+    <span lang="en"> portfolio by </span>
+    <span lang="zh"> · 作者：</span>
+    <a href="https://psyverse.fun">Gewenbo</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
